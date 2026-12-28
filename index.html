@@ -255,6 +255,25 @@ nav.bottom button.on { color: var(--ink); font-weight: 700; background: var(--so
 .live-news a { display: block; padding: .45rem 0; text-decoration: none; color: inherit; }
 .live-news small { display: block; opacity: .75; }
 .due small.left { font-weight: 700; }
+
+/* المساقات والملفات */
+.btn.back { margin-block-end: .6rem; }
+.files, .staff { list-style: none; padding: 0; margin: .4rem 0; }
+.files li, .staff li { display: flex; align-items: center; gap: .5rem; justify-content: space-between; padding: .45rem 0; border-block-start: 1px solid rgba(127,127,127,.22); }
+.files .fname, .staff li > span:first-child { min-width: 0; overflow-wrap: anywhere; }
+.files small, .staff small { display: inline-block; opacity: .7; margin-inline-start: .35rem; }
+.staff small { display: block; margin: 0; }
+.fbtns { display: flex; gap: .3rem; flex: none; }
+details.lesson { border: 1px solid rgba(127,127,127,.28); border-radius: 12px; padding: .35rem .6rem; margin: .4rem 0; }
+details.lesson > summary small { display: block; font-weight: 400; opacity: .8; }
+details.lesson textarea { width: 100%; box-sizing: border-box; margin-block-start: .4rem; }
+.badge.new { background: #b45309; color: #fff; }
+.upload { position: relative; cursor: pointer; }
+.sr-file { position: absolute; width: 1px; height: 1px; opacity: 0; overflow: hidden; }
+.upload:focus-within { outline: 2px solid #2a9d8f; }
+.live-news .btn-row { margin: 0 0 .4rem; }
+.course-head .mini-list li { flex-wrap: wrap; }
+.course-head .mini-list small { flex-basis: 100%; }
 </style>
 </head>
 <body>
