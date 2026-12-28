@@ -218,7 +218,7 @@ html[data-theme='dark'] .link { color: var(--ok); }
 .sleep-table td, .sleep-table th { padding: 3px; text-align: start; }
 .error { color: var(--danger); }
 
-nav.bottom { position: fixed; bottom: 0; inset-inline: 0; margin: 0 auto; max-width: 720px; background: var(--card); border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); padding: 4px 2px calc(4px + env(safe-area-inset-bottom)); z-index: 10; }
+nav.bottom { position: fixed; bottom: 0; inset-inline: 0; margin: 0 auto; max-width: 720px; background: var(--card); border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); padding: 4px 2px calc(4px + env(safe-area-inset-bottom)); z-index: 10; }
 nav.bottom button { background: none; border: 0; border-radius: 12px; min-height: 54px; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: .66rem; line-height: 1.25; color: var(--muted); padding: 2px; }
 nav.bottom button .ico { font-size: 1.25rem; }
 nav.bottom button.on { color: var(--ink); font-weight: 700; background: var(--soft); }
@@ -274,6 +274,24 @@ details.lesson textarea { width: 100%; box-sizing: border-box; margin-block-star
 .live-news .btn-row { margin: 0 0 .4rem; }
 .course-head .mini-list li { flex-wrap: wrap; }
 .course-head .mini-list small { flex-basis: 100%; }
+
+/* ---- الوارد والبحث الشامل ---- */
+.inbox { list-style: none; margin: 0; padding: 0; }
+.inbox li { padding: 10px 0; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+.inbox li:last-child { border-bottom: 0; }
+.tag-urgent { background: #fde2e0; color: #8c1d18; } .tag-exam { background: #fdebd9; color: #8a3b00; } .tag-done { background: #e3f4ea; color: #14633f; }
+.palette { max-height: 55vh; overflow-y: auto; margin-top: 8px; }
+.pal-item { display: block; width: 100%; text-align: start; background: transparent; border: 0; border-bottom: 1px solid var(--line); padding: 9px 2px; min-height: 44px; text-decoration: none; color: inherit; overflow-wrap: anywhere; }
+html[data-theme] a.pal-item { color: inherit; }
+.pal-item small { display: block; color: var(--muted); }
+.due-item { flex-wrap: wrap; }
+.due-item .attached, .inbox .attached { flex-basis: 100%; }
+.form.vault { margin: 8px 0; }
+.conn li { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.conn small { display: block; color: var(--muted); }
+nav.bottom button span:last-child { font-size: .72rem; }
+.files .fbtns { flex: none; }
+.files .fbtns .btn { padding-inline: 8px; }
 </style>
 </head>
 <body>
