@@ -1,4 +1,4 @@
-const C = 'yawmi-d1173ab6e4';
+const C = 'yawmi-2d6492da1a';
 const FILES = ['./', 'index.html', 'app.enc', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'maskable-512.png'];
 self.addEventListener('install', (e) => e.waitUntil(caches.open(C).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('yawmi-') && k !== C).map((k) => caches.delete(k)))).then(() => self.clients.claim())));

@@ -246,6 +246,15 @@ nav.bottom button.on { color: var(--ink); font-weight: 700; background: var(--so
   .form.grid3 { grid-template-columns: repeat(2, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+/* التحديث الحيّ */
+.card.live h3 { margin-block-end: .35rem; }
+.card.live p { margin: .25rem 0; }
+.live-news { list-style: none; padding: 0; margin: .5rem 0 0; }
+.live-news li + li { border-block-start: 1px solid rgba(127,127,127,.25); }
+.live-news a { display: block; padding: .45rem 0; text-decoration: none; color: inherit; }
+.live-news small { display: block; opacity: .75; }
+.due small.left { font-weight: 700; }
 </style>
 </head>
 <body>
